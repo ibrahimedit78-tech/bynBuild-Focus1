@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FOCUS</string>
+    <string name="accessibility_service_label">نظام التركيز والصرامة — FOCUS</string>
+    <string name="accessibility_service_description">يُستخدم فقط أثناء جلسات التركيز النشطة لاكتشاف فتح التطبيقات غير المسموحة وتنبيهك أو إرجاعك لمهمتك، دون تسجيل أي مخالفات أو جمع بيانات.</string>
+</resources>
