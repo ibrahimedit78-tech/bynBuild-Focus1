@@ -41,11 +41,11 @@ class FocusViewModel(application: Application) : AndroidViewModel(application) {
     private val _isAiThinking = MutableStateFlow(false)
     val isAiThinking: StateFlow<Boolean> = _isAiThinking.asStateFlow()
 
+    private val safeHandler = CoroutineExceptionHandler { _, _ -> }
+
     init {
         refreshInstalledApps()
     }
-
-    private val safeHandler = CoroutineExceptionHandler { _, _ -> }
 
     fun refreshInstalledApps() {
         viewModelScope.launch(Dispatchers.IO + safeHandler) {
